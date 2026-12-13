@@ -88,6 +88,8 @@ From an elegant dinner beneath the stars on the Agave Terrace to dancing the nig
 
 ![Ashlynn reclining on a gold wire chair with money in her hands, on film](/media/cp-film-bride-gold-chair.jpg 1333x2000)
 
+![Ashlynn and Bryce sharing their first dance beneath string lights and trees, on film](/media/cp-film-first-dance-trees.jpg 2000x1347)
+
 ![Ashlynn and Bryce embracing during their first dance, shot from behind on film](/media/cp-film-first-dance-back.jpg 1347x2000)
 
 And to think, it all started with a lamp we never rented.`,
