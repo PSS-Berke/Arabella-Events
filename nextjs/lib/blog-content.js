@@ -23,6 +23,71 @@
 
 export const POSTS = [
   {
+    slug: 'club-porter-wedding-enchantment-resort-sedona',
+    title: 'The Making of Club Porter',
+    couple: 'Ashlynn & Bryce',
+    date: '2026-11-07',
+    location: 'Enchantment Resort, Sedona',
+    excerpt:
+      'Less than a week before the wedding, one tulip-shaped lamp sparked an entire after-party: Club Porter, a moss-green velvet nightclub with a custom dance floor and an illuminated bar, tucked into the red rocks of Sedona.',
+    cover: {
+      src: '/media/cp-bride-arms-up-club-porter.jpg',
+      alt: 'Ashlynn dancing with her arms raised on the custom Club Porter dance floor',
+      width: 1333,
+      height: 2000,
+    },
+    vendors: [
+      { role: 'Planning, Design & Coordination', name: 'Arabella’s Weddings & Events' },
+      { role: 'Venue', name: 'Enchantment Resort, Sedona' },
+    ],
+    photos: [],
+    body: `Set against the breathtaking red rocks of Enchantment Resort, Ashlynn and Bryce’s wedding was a beautiful balance of timeless romance, modern luxury, and an unforgettable nightlife experience.
+
+![Ashlynn and Bryce sharing their first dance beneath autumn leaves and a glowing fire heater](/media/cp-first-dance-under-trees.jpg 1333x2000)
+
+## The Spark
+
+Less than a week before the wedding, Ashlynn and Bryce decided to allocate an additional budget toward transforming the ballroom into an after-party experience.
+
+I sent Ashlynn a handful of décor pieces that were still available, and one in particular caught her eye: a tulip-shaped suede fringe lamp. Although we never ended up renting that lamp, that single piece of décor ignited a little spark of inspiration that quickly turned into an entire firework show.
+
+And so, Club Porter was born.
+
+![The Club Porter bar with a gold circular shelf, pink feathers and a green velvet runner reading Cheers to The Porters](/media/cp-bar-cheers-porters.jpg 1333x2000)
+![A glowing brass lamp on a black-draped cocktail table beside green velvet lounge chairs](/media/cp-lounge-lamp-velvet.jpg 1333x2000)
+
+## Club Porter
+
+Drawing inspiration from Park MGM and the glamour of the 1920s, I conceptualized, designed, and sourced an entirely new ballroom experience in under a week. Dramatic moss-green draping, moody lighting, black linens, a custom dance floor, and an illuminated bar transformed the space into a sophisticated, immersive nightclub tucked away in the red rocks of Sedona.
+
+![The full Club Porter bar framed by gold wire barstools, with beaded lamps and moss-green velvet drapery](/media/cp-bar-wide-gold-shelf.jpg 2000x1333)
+
+![Blueberry cream cupcakes on a silver tray against moss-green velvet](/media/cp-dessert-blueberry-cups.jpg 1333x2000)
+![A dessert display of cupcakes and chocolate mousse cups on layered green velvet, on film](/media/cp-film-dessert-velvet.jpg 1333x2000)
+
+![Ashlynn dancing with her arms raised on the custom Club Porter dance floor](/media/cp-bride-arms-up-club-porter.jpg 1333x2000)
+
+![Ashlynn and Bryce making it rain with money guns on the dance floor](/media/cp-money-rain-dance.jpg 1333x2000)
+![Ashlynn seated on a gold wire barstool in a lace fringe mini dress and white cowboy boots](/media/cp-bride-gold-chair-money.jpg 1333x2000)
+
+What I love most about this wedding is how organically the design came together. Sometimes, all it takes is one unexpected piece of inspiration and a couple who trusts your creative vision to create something remarkable.
+
+![Bryce leading Ashlynn into a dip on the Club Porter dance floor, her bouquet in hand](/media/cp-dip-bouquet-dance-floor.jpg 1333x2000)
+
+## Dinner Beneath the Stars
+
+From an elegant dinner beneath the stars on the Agave Terrace to dancing the night away at Club Porter, Ashlynn and Bryce’s wedding was truly an experience.
+
+![Bryce giving a toast as Ashlynn laughs, beside a glowing adobe fireplace](/media/cp-toast-terracotta-fireplace.jpg 1333x2000)
+![Ashlynn and Bryce raising their cocktails at the head table beside a fire heater](/media/cp-couple-toast-fire-heater.jpg 1333x2000)
+
+![Bryce with the microphone and Ashlynn raising a shot glass behind a head table of white florals, on film](/media/cp-film-toast-head-table.jpg 2000x1347)
+
+![Ashlynn reclining on a gold wire chair with money in her hands, on film](/media/cp-film-bride-gold-chair.jpg 1333x2000)
+
+And to think, it all started with a lamp we never rented.`,
+  },
+  {
     slug: 'red-rock-wedding-amara-resort-sedona',
     title: 'A Sedona Wedding Beneath the Red Rocks',
     couple: 'Jenna & Derek',
