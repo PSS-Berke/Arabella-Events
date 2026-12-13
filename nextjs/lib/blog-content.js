@@ -65,6 +65,7 @@ Drawing inspiration from Park MGM and the glamour of the 1920s, I conceptualized
 ![Blueberry cream cupcakes on a silver tray against moss-green velvet](/media/cp-dessert-blueberry-cups.jpg 1333x2000)
 ![A dessert display of cupcakes and chocolate mousse cups on layered green velvet, on film](/media/cp-film-dessert-velvet.jpg 1333x2000)
 
+![Ashlynn twirling in her gown with a cocktail in hand as Bryce watches](/media/cp-bride-dancing-gown.jpg 1333x2000)
 ![Ashlynn dancing with her arms raised on the custom Club Porter dance floor](/media/cp-bride-arms-up-club-porter.jpg 1333x2000)
 
 ![Ashlynn and Bryce making it rain with money guns on the dance floor](/media/cp-money-rain-dance.jpg 1333x2000)
@@ -83,7 +84,11 @@ From an elegant dinner beneath the stars on the Agave Terrace to dancing the nig
 
 ![Bryce with the microphone and Ashlynn raising a shot glass behind a head table of white florals, on film](/media/cp-film-toast-head-table.jpg 2000x1347)
 
+![Bryce and Ashlynn raising their glasses at the head table beside the adobe fireplace, in black and white](/media/cp-bw-toast-fireplace.jpg 1333x2000)
+
 ![Ashlynn reclining on a gold wire chair with money in her hands, on film](/media/cp-film-bride-gold-chair.jpg 1333x2000)
+
+![Ashlynn and Bryce embracing during their first dance, shot from behind on film](/media/cp-film-first-dance-back.jpg 1347x2000)
 
 And to think, it all started with a lamp we never rented.`,
   },
