@@ -998,6 +998,21 @@ Hannah and Michael wanted something eclectic, whimsical, romantic, and a little 
 
 And for someone who absolutely loves mixing textures, playing with unconventional design elements, and creating things you don't see at every wedding, this was a dream.
 
+## Vows on a Patchwork of Rugs
+
+Their ceremony took place beneath ivy-covered trees on a patchwork of vintage rugs layered over the grass, with a little stone fountain behind and ground arrangements of roses, zinnias, and carnations in pink, apricot, and golden yellow.
+
+![Layered vintage rugs and flower arrangements set before a small stone fountain, the ceremony space framed by wooden chairs](/media/hm-rugs-fountain-aisle.jpg 1333x2000)
+![The ceremony space seen through ivy-covered trees, vintage rugs and pink and apricot floral arrangements before a stone fountain](/media/hm-rugs-fountain-ivy-frame.jpg 1333x2000)
+
+![Hannah in her caped lace gown walking down the grass aisle toward Michael and the officiant as guests look on](/media/hm-aisle-walk-rugs-guests.jpg 2000x1333)
+
+![Hannah and Michael holding hands as they face each other on layered vintage rugs, her long veil and caped lace gown trailing across the grass](/media/hm-vows-rugs-ivy-wide.jpg 2000x1333)
+
+![Hannah and Michael exchanging rings before their officiant on layered vintage rugs beneath an ivy-covered tree, ground arrangements of roses and zinnias on either side](/media/hm-vows-rings-ivy-trees.jpg 1332x2000)
+
+![A ground floral arrangement of pink roses, yellow zinnias, peach carnations and sedum beside a vintage rug](/media/hm-ground-florals-roses-zinnias.jpg 2000x1333)
+
 ## A Forest Floor Filled With Romance
 
 Our design was built around the idea of bringing an enchanted, almost storybook-like atmosphere into the woods.
@@ -1013,6 +1028,11 @@ We decided to incorporate draped, styled Vanilla Lamour linens with lace overlay
 The vanilla linens provided a soft foundation, while lace, silver, and candlelight introduced the character and texture that made the design so unique.
 
 I wanted the tables to feel like something you might stumble upon deep in an enchanted forest. A little mysterious, a little whimsical, and completely romantic.
+
+![A brass crystal-draped chandelier hanging from a black wrapped arch among string lights and tall trees](/media/hm-brass-chandelier-string-lights-arch.jpg 2000x1333)
+
+![The sweetheart table with lace and satin linens, gold goblets, tall candles, ground arrangements of roses and zinnias on vintage rugs, and Just Married lace bibs hanging from the tree](/media/hm-sweetheart-table-floral-lace-chandelier.jpg 1333x2000)
+![A white buttercream cake topped with celosia, mums and hydrangea on a gold cake stand](/media/hm-cake-celosia-hydrangea-gold-stand.jpg 1333x2000)
 
 ## The Art of Mixing the Unexpected
 
@@ -1047,6 +1067,19 @@ That's what I loved so much about this celebration. We could create an incredibl
 From their checkered dance floor to their *Lord of the Rings*-inspired ceremony music and joyful recessional to "I'm a Believer," there was never a dull moment.
 
 Michael even handcrafted their menus and signage, adding another personal touch to a wedding already filled with so much character.
+
+![A buffet table draped in cream linen with salads, a chafing dish and cornbread set before a dark wall](/media/hm-buffet-table-draped-linen.jpg 2000x1333)
+
+![A framed handmade menu draped with amaranthus beside a salad topped with edible flowers on a draped buffet table](/media/hm-buffet-edible-flower-salad-menu.jpg 2000x1333)
+
+![Hannah and Michael’s first dance on the checkerboard floor, guests smiling and filming from their chairs beneath string lights](/media/hm-first-dance-guests-watching.jpg 1333x2000)
+![The bride twirling in her caped lace gown on the checkerboard dance floor, guests watching beneath the trees](/media/hm-first-dance-twirl-cape-gown.jpg 1333x2000)
+
+![A guest giving a toast with a microphone while the couple laugh at their sweetheart table beneath a blue spruce, chandelier and string lights, a checkerboard dance floor in the foreground](/media/hm-toast-sweetheart-table-night.jpg 2000x1333)
+
+![A guest giving a toast with a microphone while the couple look on from their satin-draped sweetheart table, Just Married lace bibs hanging in the blue spruce above](/media/hm-night-toast-sweetheart-table.jpg 2000x1333)
+
+![The groom giving a toast at the sweetheart table while the bride laughs beside him, floral arrangements at the base of the table and a chandelier overhead](/media/hm-groom-toast-bride-laughing.jpg 1333x2000)
 
 **I don't believe elegance and fun have to be mutually exclusive.** You can have the most beautiful tablescape in the world and still surprise your guests with something completely ridiculous.
 

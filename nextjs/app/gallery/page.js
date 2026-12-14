@@ -126,6 +126,16 @@ const DESIGN_FROM_GALLERY = new Set([
   '/media/sz-dinner-tables-dusk-5a02f731.jpg',
   '/media/table-drape-styling-pin-up-04ac993f.jpg',
   '/media/sz-bride-ivory-draping-d87ccc9f.jpg',
+  '/media/hm-buffet-table-draped-linen.jpg',
+  '/media/hm-buffet-edible-flower-salad-menu.jpg',
+  '/media/hm-sweetheart-table-floral-lace-chandelier.jpg',
+  '/media/hm-brass-chandelier-string-lights-arch.jpg',
+  '/media/hm-cake-celosia-hydrangea-gold-stand.jpg',
+  '/media/hm-rugs-fountain-aisle.jpg',
+  '/media/hm-rugs-fountain-ivy-frame.jpg',
+  '/media/hm-ground-florals-roses-zinnias.jpg',
+  '/media/hm-night-toast-sweetheart-table.jpg',
+  '/media/hm-toast-sweetheart-table-night.jpg',
 ]);
 
 const HERO = GALLERY_ITEMS[0]; // wide 4.7:1 film clip, full width above the columns
