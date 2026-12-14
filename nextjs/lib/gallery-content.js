@@ -49,7 +49,7 @@ const ADDED_ITEMS = [
   ['cabin-shoot-placing-menus-8202a2db.jpg', 1334, 2000, 'Tucking custom menus onto gold-rimmed place settings'],
   ['cabin-shoot-smiling-f3d0f913.jpg', 1334, 2000, 'Laughing behind a candlelit tablescape in an autumn garden'],
   ['cabin-shoot-laughing-14ed8beb.jpg', 1334, 2000, 'A candid laugh behind the candles and white roses of a forest tablescape'],
-  ['brides-walking-hand-in-hand-string-lights.jpg', 1290, 1720, 'Two brides in white gowns walking hand in hand beneath string lights, one holding a cocktail'],
+  ['brides-walking-hand-in-hand-string-lights.jpg', 1290, 1720, 'Brynn and Megan in white gowns walking hand in hand beneath string lights, one holding a cocktail'],
 ].map(([file, width, height, alt]) => ({
   type: 'image',
   src: `/media/${file}`,
