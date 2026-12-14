@@ -4,6 +4,7 @@ import Testimonials from '@/components/Testimonials';
 import HomeHero from '@/components/HomeHero';
 import PressBar from '@/components/PressBar';
 import PostCover from '@/components/PostCover';
+import Reveal from '@/components/Reveal';
 import { VENDORS } from '@/lib/vendors-content';
 import { IMG } from '@/lib/content';
 import { HEART_PARAS } from '@/lib/about-content';
@@ -121,9 +122,7 @@ export default function Home() {
 
       {/* Design photos from recent weddings */}
       <section className="mx-auto max-w-[1120px] px-6 pb-12 text-center md:px-10 md:pb-16">
-        <div className={SCRIPT}>a peek at our</div>
-        <h2 className={`${H2} mt-2`}>Design</h2>
-        <Link href={DESIGN_FEATURE.href} className="group mt-10 block overflow-hidden">
+        <Link href={DESIGN_FEATURE.href} className="group relative block overflow-hidden">
           <Image
             src={DESIGN_FEATURE.src}
             alt={DESIGN_FEATURE.alt}
@@ -132,6 +131,12 @@ export default function Home() {
             sizes="(min-width: 1120px) 1040px, 92vw"
             className="h-auto w-full transition-transform duration-700 group-hover:scale-[1.02]"
           />
+          {/* A soft wash, then the heading in white; it fades in as the photo scrolls into view */}
+          <div aria-hidden="true" className="pointer-events-none absolute inset-0 bg-gradient-to-b from-black/50 via-black/20 to-black/55" />
+          <Reveal delay={250} className="pointer-events-none absolute inset-0 flex flex-col items-center justify-center text-center text-white">
+            <div className="font-script text-[44px] leading-none drop-shadow-[0_2px_12px_rgba(0,0,0,0.45)] md:text-[72px]">a peek at our</div>
+            <h2 className="m-0 mt-2 font-display text-[30px] font-normal uppercase tracking-[0.24em] drop-shadow-[0_2px_12px_rgba(0,0,0,0.45)] md:text-[56px]">Design</h2>
+          </Reveal>
         </Link>
         <div className="mt-3 grid grid-cols-2 gap-3 md:mt-4 md:grid-cols-3 md:gap-4">
           {DESIGN.map((d) => (
