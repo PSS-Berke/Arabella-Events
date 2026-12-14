@@ -1081,9 +1081,19 @@ Michael even handcrafted their menus and signage, adding another personal touch 
 
 ![The groom giving a toast at the sweetheart table while the bride laughs beside him, floral arrangements at the base of the table and a chandelier overhead](/media/hm-groom-toast-bride-laughing.jpg 1333x2000)
 
+![The couple feeding each other cake by candlelight at a satin-draped dessert table, with brass candelabras, a floral-topped cake, cookies and roses](/media/hm-cake-feeding-candelabras.jpg 2000x1333)
+
+![The bride laughing and twirling in her lace gown on the checkerboard dance floor as guests dance and cheer](/media/hm-bride-dancing-twirl-checkerboard.jpg 2000x1333)
+
 **I don't believe elegance and fun have to be mutually exclusive.** You can have the most beautiful tablescape in the world and still surprise your guests with something completely ridiculous.
 
 In fact, those unexpected moments are often the ones everyone remembers.
+
+![A guest in a hot dog costume holding a jeweled funnel as the bride drinks from it on the checkerboard dance floor, the groom and cheering guests behind them](/media/hm-hot-dog-guy-funnel-bride.jpg 2000x1333)
+
+![Guests cheering with arms raised as the bride takes her turn at the funnel beneath a chandelier and string lights](/media/hm-funnel-crowd-cheering.jpg 2000x1333)
+
+![The bride and groom with their arms raised, cheering on the dance floor beneath the chandelier](/media/hm-bride-groom-cheering-dance-floor.jpg 2000x1333)
 
 And for Hannah and Michael, a little whimsy, a little romance, and a whole lot of personality made for the perfect celebration.
 

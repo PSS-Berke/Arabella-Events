@@ -136,6 +136,7 @@ const DESIGN_FROM_GALLERY = new Set([
   '/media/hm-ground-florals-roses-zinnias.jpg',
   '/media/hm-night-toast-sweetheart-table.jpg',
   '/media/hm-toast-sweetheart-table-night.jpg',
+  '/media/hm-cake-feeding-candelabras.jpg',
 ]);
 
 const HERO = GALLERY_ITEMS[0]; // wide 4.7:1 film clip, full width above the columns
