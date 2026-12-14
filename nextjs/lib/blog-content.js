@@ -84,6 +84,7 @@ Monique and Ian’s wedding was a beautiful reminder that weddings don't always 
     slug: 'club-porter-wedding-enchantment-resort-sedona',
     title: 'The Making of Club Porter',
     couple: 'Ashlynn & Bryce',
+    photographer: { name: 'MW Photography' },
     date: '2026-11-07',
     location: 'Enchantment Resort, Sedona',
     excerpt:
@@ -228,6 +229,7 @@ Arabella
     slug: 'intimate-wildflower-wedding-creekside-inn-sedona',
     title: 'An Intimate Wildflower Wedding Along Oak Creek',
     couple: 'Patricia & Drew',
+    photographer: { name: 'HoneyRun Photography' },
     // Date to confirm with Arabella (Oct 2026).
     date: '2026-05-16',
     location: 'Creekside Inn, Sedona',
@@ -968,6 +970,7 @@ Arabella
     slug: 'enchanted-forest-wedding-don-hoels-cabins-sedona',
     title: 'An Enchanted Forest: A Whimsical Wedding at Hoel Reserve',
     couple: 'Hannah & Michael',
+    photographer: { name: 'Danielle Holman' },
     date: '2026-09-05',
     location: 'Hoel Reserve (formerly Don Hoel’s Cabins), Sedona',
     excerpt:
