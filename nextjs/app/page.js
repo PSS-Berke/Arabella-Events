@@ -151,6 +151,27 @@ export default function Home() {
         </div>
       </section>
 
+      {/* Feature: the brides walking (Dec 2026) */}
+      <section className="border-y border-[#e6ddd2] bg-white px-6 py-12 md:py-16">
+        <div className="mx-auto grid max-w-[900px] items-center gap-10 md:grid-cols-2 md:gap-14">
+          <Image
+            src="/media/brides-walking-hand-in-hand-string-lights.jpg"
+            alt="Two brides in white gowns walking hand in hand beneath string lights, one holding a cocktail"
+            width={1290}
+            height={1720}
+            sizes="(min-width: 768px) 420px, 92vw"
+            className="mx-auto h-auto w-full max-w-[420px]"
+          />
+          <div className="text-center md:text-left">
+            <div className={SCRIPT}>weddings</div>
+            <h2 className={`${H2} mt-2`}>Designed to leave you in awe</h2>
+            <div className="mt-8">
+              <Link href="/contact" className={LINK}>Inquire now</Link>
+            </div>
+          </div>
+        </div>
+      </section>
+
       {/* Reviews */}
       <section className="border-y border-[#e6ddd2] bg-white px-6 pt-12 md:pt-16">
         <h2 className="m-0">

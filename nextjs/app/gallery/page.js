@@ -66,7 +66,7 @@ const FLOW = REST.flatMap((item, i) => (EXTRAS.has(i) ? [EXTRAS.get(i), item] : 
 const ratio = (item) => (item.ar ? item.ar : `${item.d.w} / ${item.d.h}`);
 
 // "the art of Design": tablescapes and details, all full-resolution.
-const DESIGN = [
+const DESIGN_BASE = [
   { src: '/media/cabin-tablescape-forest-table-a0e8e91e.jpg', alt: 'A long candlelit table set beneath towering pines', w: 1334, h: 2000 },
   { src: '/media/hh-long-table-tapers-menus-111372ff.jpg', alt: 'Long white table with taper candles in tall glass hurricanes', w: 1067, h: 1600 },
   { src: '/media/cabin-tablescape-candles-closeup-262bd28b.jpg', alt: 'Mauve pillar and ivory taper candles with white roses in bud vases on a chiffon runner', w: 1334, h: 2000 },
@@ -77,6 +77,17 @@ const DESIGN = [
   { src: '/media/film-sculptural-cake-monogram-61ca5afb.jpg', alt: 'A sculptural ivory wedding cake with the couple’s monogram', w: 1078, h: 1600 },
   { src: '/media/cabin-tablescape-autumn-trees-8558bb08.jpg', alt: 'Ivory and mauve candlelit tablescape under towering autumn trees', w: 1334, h: 2000 },
 ];
+// A creekside forest wedding (white calla lilies, chandeliers and string lights),
+// woven in between the others so no one wedding clusters.
+const DESIGN_CALLA = [
+  { src: '/media/calla-lily-long-table-white-runner.jpg', alt: 'A long wooden table with white calla lilies and a chiffon runner beneath string lights and chandeliers', w: 1290, h: 1839 },
+  { src: '/media/sweetheart-table-how-sweet-it-is-chandelier.jpg', alt: 'A sweetheart table in sage linen under a crystal chandelier, with a banner reading How sweet it is to be loved by you', w: 1290, h: 1849 },
+  { src: '/media/calla-lily-tables-forest-creekside.jpg', alt: 'Two long tables of calla lilies and chiffon runners in a creekside forest, string lights and chandeliers overhead', w: 1290, h: 807 },
+  { src: '/media/chandeliers-string-lights-calla-tables.jpg', alt: 'Crystal chandeliers and string lights above long wooden tables with calla lilies', w: 1290, h: 1843 },
+  { src: '/media/calla-lily-table-cross-back-chairs.jpg', alt: 'A candlelit table of calla lilies lined with cross-back chairs under string lights', w: 1290, h: 1804 },
+  { src: '/media/guests-dining-under-chandeliers.jpg', alt: 'Guests dining at long tables under chandeliers and string lights in a forest at night', w: 1290, h: 1792 },
+];
+const DESIGN = DESIGN_BASE.flatMap((d, i) => (DESIGN_CALLA[i] ? [d, DESIGN_CALLA[i]] : [d]));
 // Then every design-focused photo from the gallery not already above.
 const DESIGN_ALL = [
   ...DESIGN,
