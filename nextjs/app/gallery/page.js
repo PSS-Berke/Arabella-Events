@@ -81,6 +81,13 @@ const DESIGN_FROM_GALLERY = new Set([
   '/media/ja-vintage-cake-initials-c75c40bf.jpg',
   '/media/signage-reeders-welcome-1d626d80.jpg',
   '/media/film-checkerboard-floor-red-rock-night.jpg',
+  '/media/mi-pressed-flower-place-cards-cocktails.jpg',
+  '/media/mi-pressed-flower-plates-monique-ian.jpg',
+  '/media/mi-monique-place-setting-bouquet.jpg',
+  '/media/mi-sweetheart-table-draped-trees.jpg',
+  '/media/mi-sweetheart-florals-candles.jpg',
+  '/media/mi-charcuterie-brisket-table.jpg',
+  '/media/mi-ceremony-lawn-round-tables-gazebo.jpg',
 ]);
 
 const HERO = GALLERY_ITEMS[0]; // wide 4.7:1 film clip, full width above the columns
