@@ -40,20 +40,38 @@ const SERVICES = [
   {
     eyebrow: 'Signature',
     name: 'Full Planning + Design',
-    href: '/services',
-    img: { src: '/media/hh-long-table-tapers-menus-111372ff.jpg', alt: 'Long white table with taper candles in tall glass hurricanes and gradient menus', w: 1067, h: 1600 },
+    href: '/services#full-planning',
+    img: { src: '/media/chandeliers-string-lights-calla-tables.jpg', alt: 'Crystal chandeliers and string lights above long wooden tables with white calla lilies', w: 1290, h: 1843 },
+  },
+  {
+    eyebrow: 'Starting at $10,500',
+    name: 'Planning + Film Photography',
+    href: '/services#dana-and-arabella',
+    img: { src: '/media/ja-kiss-at-gate-359bdc33.jpg', alt: 'A bride in a lace mantilla and gold satin gown kissing her groom at the Tlaquepaque gate', w: 1333, h: 2000 },
   },
   {
     eyebrow: 'All-inclusive',
     name: 'Micro Weddings at Tlaquepaque',
     href: '/services#micro-weddings',
-    img: { src: '/media/tlaquepaque-long-tables-candelabras-b3ab62f7.jpg', alt: 'Long candlelit tables with gold candelabras and red roses in a Tlaquepaque courtyard at night', w: 1333, h: 2000 },
+    img: { src: '/media/crystal-chandelier-amaranth-1b294729.jpg', alt: 'A crystal chandelier draped with red amaranth beneath string lights at night', w: 1333, h: 2000 },
+  },
+  {
+    eyebrow: 'Starting at $5,900',
+    name: 'Partial Planning',
+    href: '/services#partial-planning',
+    img: { src: '/media/sweetheart-table-how-sweet-it-is-chandelier.jpg', alt: 'A sweetheart table in sage linen under a crystal chandelier, with a banner reading How sweet it is to be loved by you', w: 1290, h: 1849 },
+  },
+  {
+    eyebrow: 'Add-ons',
+    name: 'À la Carte Services',
+    href: '/services#a-la-carte',
+    img: { src: '/media/red-anthurium-floral-table-d523165a.jpg', alt: 'Tall red anthurium, orchid and amaranth arrangement beside a crushed-velvet sweetheart table', w: 1333, h: 2000 },
   },
   {
     eyebrow: 'Reserve online',
     name: 'Rentals',
     href: '/rentals',
-    img: { src: '/media/gold-candelabra-hurricanes-b0a78a95.jpg', alt: 'Gold candelabra with taper candles in glass hurricanes on a reception table', w: 1333, h: 2000 },
+    img: { src: '/media/tlaquepaque-long-tables-candelabras-b3ab62f7.jpg', alt: 'Long candlelit tables with gold candelabras and red roses in a Tlaquepaque courtyard at night', w: 1333, h: 2000 },
   },
 ];
 
@@ -98,7 +116,7 @@ export default function Home() {
       <section className="mx-auto max-w-[1120px] px-6 py-12 text-center md:px-10 md:py-16">
         <div className={SCRIPT}>ways to</div>
         <h2 className={`${H2} mt-2`}>Work With Us</h2>
-        <div className="mt-10 grid gap-14 md:grid-cols-3 md:gap-8">
+        <div className="mt-10 grid gap-14 md:grid-cols-3 md:gap-x-8 md:gap-y-16">
           {SERVICES.map((s) => (
             <Link key={s.name} href={s.href} className="group flex flex-col items-center no-underline text-inherit">
               <div className="w-full overflow-hidden">
