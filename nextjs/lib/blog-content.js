@@ -31,8 +31,8 @@ export const POSTS = [
     excerpt:
       'Less than a week before the wedding, one tulip-shaped lamp sparked an entire after-party: Club Porter, a moss-green velvet nightclub with a custom dance floor and an illuminated bar, tucked into the red rocks of Sedona.',
     cover: {
-      src: '/media/cp-bride-arms-up-club-porter.jpg',
-      alt: 'Ashlynn dancing with her arms raised on the custom Club Porter dance floor',
+      src: '/media/cp-first-dance-under-trees.jpg',
+      alt: 'Ashlynn and Bryce sharing their first dance beneath autumn leaves and a glowing fire heater',
       width: 1333,
       height: 2000,
     },
@@ -655,10 +655,10 @@ Arabella
     excerpt:
       'Eucalyptus and a touch of orange became a warm, Spanish-inspired celebration of terracotta, autumn florals, papel picado and candlelight in the Tlaquepaque courtyard.',
     cover: {
-      src: '/media/tlaquepaque-terracotta-tables-papel-picado-3a7c14f6.jpg',
-      alt: 'Wooden farm tables set with terracotta vessels and candles beneath papel picado along a Tlaquepaque wall at night',
-      width: 1290,
-      height: 1822,
+      src: '/media/ar-photo-booth-grooms-entrance.jpg',
+      alt: 'Andrew and Rafael sharing a smile inside the vintage photo booth, the red curtain beside them',
+      width: 1333,
+      height: 2000,
     },
     photos: [],
     body: `When Andrew and Rafael booked us in November 2025, they were planning their destination wedding all the way from Washington. They had fallen in love with Tlaquepaque in Sedona and came to us with an initial vision of eucalyptus greenery and touches of orange.
@@ -1040,10 +1040,10 @@ Sometimes, a little bit of magic happens when you let a wedding be exactly what 
     description:
       "Discover Hannah and Hunter's timeless Tlaquepaque wedding in Sedona, planned in seven weeks with custom monograms, elegant tablescapes, and bespoke details.",
     cover: {
-      src: '/media/hh-long-table-sycamores-db3920b9.jpg',
-      alt: 'Long white banquet table with tall glass candles and orange florals beneath the sycamores at Tlaquepaque',
-      width: 1536,
-      height: 1024,
+      src: '/media/hh-first-dance-photo-booth-cb5b6c6e.jpg',
+      alt: 'Hunter lifting Hannah in a joyful first dance in front of a vintage photo booth',
+      width: 1067,
+      height: 1600,
     },
     photos: [],
     body: `*An intimate reflection of timeless elegance, thoughtful design, and the beauty of creating something entirely personal.*
@@ -1167,10 +1167,10 @@ Hannah and Hunter, thank you for trusting me with your vision, allowing me to be
     excerpt:
       "A full-circle return to L'Auberge de Sedona: calla lilies, chiffon runners, and chandeliers above dinner along Oak Creek, a transformed ballroom, and a live tattoo artist, all planned in seven months.",
     cover: {
-      src: '/media/bm-night-tables-chandeliers-c482e0c7.jpg',
-      alt: 'Brynn and Megan walking hand in hand between long calla-lily tables beneath string lights and crystal chandeliers',
+      src: '/media/brides-walking-hand-in-hand-string-lights.jpg',
+      alt: 'Brynn and Megan in white gowns walking hand in hand beneath string lights, one holding a cocktail',
       width: 1290,
-      height: 1527,
+      height: 1720,
     },
     photos: [],
     body: `L'Auberge de Sedona will always have a special place in my heart.
@@ -1307,10 +1307,10 @@ Arabella
     excerpt:
       'Where it all began: a vintage-inspired vow renewal with colored glassware, green satin, garden florals, a dramatic floral veil, and disco balls suspended above the reception.',
     cover: {
-      src: '/media/id-floral-veil-bw-340cf096.jpg',
-      alt: 'Isa in her dimensional floral veil and gown, reflected in a gilded mirror, in black and white',
+      src: '/media/id-kiss-window-pearls-f0f550fc.jpg',
+      alt: "Isa and Dylan's kiss in the window light, her layered pearls catching the sun",
       width: 1290,
-      height: 1536,
+      height: 1535,
     },
     photos: [],
     body: `This one takes me back to the very beginning of my career, long before Arabella's Weddings & Events became what it is today.
