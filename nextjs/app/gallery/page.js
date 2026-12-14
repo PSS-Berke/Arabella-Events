@@ -81,7 +81,7 @@ const DESIGN_BASE = [
 // woven in between the others so no one wedding clusters.
 const DESIGN_CALLA = [
   { src: '/media/calla-lily-long-table-white-runner.jpg', alt: 'A long wooden table with white calla lilies and a chiffon runner beneath string lights and chandeliers', w: 1290, h: 1839 },
-  { src: '/media/sweetheart-table-how-sweet-it-is-chandelier.jpg', alt: 'A sweetheart table in sage linen under a crystal chandelier, with a banner reading How sweet it is to be loved by you', w: 1290, h: 1821 },
+  { src: '/media/sweetheart-table-how-sweet-it-is-chandelier.jpg', alt: 'A sweetheart table in sage linen under a crystal chandelier, with a banner reading How sweet it is to be loved by you', w: 1290, h: 1849 },
   { src: '/media/calla-lily-tables-forest-creekside.jpg', alt: 'Two long tables of calla lilies and chiffon runners in a creekside forest, string lights and chandeliers overhead', w: 1290, h: 807 },
   { src: '/media/chandeliers-string-lights-calla-tables.jpg', alt: 'Crystal chandeliers and string lights above long wooden tables with calla lilies', w: 1290, h: 1843 },
   { src: '/media/calla-lily-table-cross-back-chairs.jpg', alt: 'A candlelit table of calla lilies lined with cross-back chairs under string lights', w: 1290, h: 1804 },
