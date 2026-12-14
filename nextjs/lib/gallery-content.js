@@ -189,6 +189,11 @@ const ADDED_ITEMS = [
   ['hm-rugs-fountain-ivy-frame.jpg', 1333, 2000, "The ceremony space seen through ivy-covered trees, vintage rugs and pink and apricot floral arrangements before a stone fountain"],
   ['hm-ground-florals-roses-zinnias.jpg', 2000, 1333, "A ground floral arrangement of pink roses, yellow zinnias, peach carnations and sedum beside a vintage rug"],
   ['hm-night-toast-sweetheart-table.jpg', 2000, 1333, "A guest giving a toast with a microphone while the couple look on from their satin-draped sweetheart table, Just Married lace bibs hanging in the blue spruce above"],
+  ['hm-cake-feeding-candelabras.jpg', 2000, 1333, "The couple feeding each other cake by candlelight at a satin-draped dessert table, with brass candelabras, a floral-topped cake, cookies and roses"],
+  ['hm-bride-dancing-twirl-checkerboard.jpg', 2000, 1333, "The bride laughing and twirling in her lace gown on the checkerboard dance floor as guests dance and cheer"],
+  ['hm-hot-dog-guy-funnel-bride.jpg', 2000, 1333, "A guest in a hot dog costume holding a jeweled funnel as the bride drinks from it on the checkerboard dance floor, the groom and cheering guests behind them"],
+  ['hm-funnel-crowd-cheering.jpg', 2000, 1333, "Guests cheering with arms raised as the bride takes her turn at the funnel beneath a chandelier and string lights"],
+  ['hm-bride-groom-cheering-dance-floor.jpg', 2000, 1333, "The bride and groom with their arms raised, cheering on the dance floor beneath the chandelier"],
 ].map(([file, width, height, alt]) => ({
   type: 'image',
   src: `/media/${file}`,
