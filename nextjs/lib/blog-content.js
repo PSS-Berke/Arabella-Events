@@ -683,8 +683,11 @@ Some arrangements were tucked into the vessels, while others spilled out of them
 
 The combination of the pottery, rich orange florals, and natural wooden tables was exactly what I had envisioned.
 
-![Patterned dinnerware, terracotta candleholders, taper candles and a vessel of red chrysanthemums on a wooden table](/media/ar-terracotta-place-settings-abd63dbb.jpg 709x1036)
-![A low arrangement of burnt-red chrysanthemums on a taupe runner between glassware](/media/ar-chrysanthemum-centerpiece-3dc0f657.jpg 709x1036)
+![Patterned dinnerware, taper candles and a terracotta vessel of red and orange chrysanthemums on a wooden table](/media/ar-terracotta-place-settings-hi.jpg 1333x2000)
+![A low arrangement of burnt-red chrysanthemums on a taupe runner between glassware](/media/ar-chrysanthemum-centerpiece-hi.jpg 1333x2000)
+
+![Orange and red mums spilling from a terracotta vessel beside a hand-lettered terracotta place card](/media/ar-mums-terracotta-place-card.jpg 1333x2000)
+![A place setting with a patterned plate, bronze flatware and a chalkboard-style menu beside a vessel of mums](/media/ar-place-setting-menu.jpg 1333x2000)
 
 ## All in the Details
 
@@ -692,8 +695,8 @@ If you know me, you know I LOVE the little details.
 
 We decided to incorporate traditional Mexican papel picado throughout the courtyard to really lean into the Spanish-inspired atmosphere. With Tlaquepaque's architecture and the existing string lights overhead, it completely transformed the space.
 
-![Long wooden banquet tables with terracotta vessels beneath rows of white papel picado and string lights](/media/ar-long-tables-papel-picado-e565ed02.jpg 709x1036)
-![Banquet tables with taupe runners and terracotta pottery lining the Tlaquepaque courtyard](/media/ar-banquet-tables-courtyard-9d4ab4af.jpg 709x1036)
+![Long wooden banquet tables with terracotta vessels beneath rows of white papel picado and string lights](/media/ar-long-tables-papel-picado-hi.jpg 1333x2000)
+![Banquet tables with taupe runners and terracotta pottery beneath papel picado in the Tlaquepaque courtyard](/media/ar-banquet-tables-courtyard-hi.jpg 1333x2000)
 
 We kept the wooden banquet tables exposed and layered them with soft taupe runners that draped over the edges. We brought in patterned dinnerware that complemented the papel picado, terracotta candleholders, taper candles, and plenty of votives.
 
@@ -701,7 +704,7 @@ I wanted the tables to feel warm and inviting, but still have enough interesting
 
 We also incorporated a beautiful warm-toned checkerboard dance floor right in the center of the courtyard, with the long banquet tables lining either side.
 
-![A warm-toned checkerboard dance floor in the center of the courtyard with banquet tables on either side](/media/ar-checkerboard-dance-floor-9d8cea12.jpg 709x468)
+![A warm-toned checkerboard dance floor in the center of the courtyard with banquet tables on either side](/media/ar-checkerboard-dance-floor-hi.jpg 2000x1333)
 
 Everything tied together without feeling overly matched.
 
@@ -715,13 +718,15 @@ We carried the florals down to the ground, added clusters of pillar candles, and
 
 The ivory draping behind them softened the entire space, and the lantern hanging overhead was the perfect finishing touch.
 
-![The grooms' sweetheart table with wooden chairs, satin draping, pillar candles and florals beneath papel picado and a lantern](/media/ar-sweetheart-table-1fd389a0.jpg 789x482)
+![The grooms' sweetheart table with wooden chairs, satin draping, pillar candles and florals beneath papel picado and a lantern](/media/ar-sweetheart-table-hi.jpg 2000x1333)
 
 It was romantic, a little dramatic, and so beautiful once all the candles were lit.
 
 And of course, we couldn't forget the cake!
 
 **Sedona Bakery** created an especially tall burnt-orange wedding cake that fit right into our color palette. I love when even the cake becomes part of the overall design rather than feeling like a completely separate element.
+
+![The tall burnt-orange cake with cream sugar florals, on a gold stand beneath papel picado](/media/ar-cake-grooms-papel-picado.jpg 2000x1333)
 
 ![A dessert table of tiered cupcake stands and florals on satin draping](/media/ar-dessert-table-69a5d756.jpg 709x468)
 
@@ -735,6 +740,11 @@ It was such a fun, unexpected way to kick off the reception and brought so much 
 
 I always love when couples find ways to make their wedding feel like THEM, and this was definitely one of those moments we'll remember!
 
+![Andrew and Rafael sharing a smile inside the vintage photo booth, the red curtain beside them](/media/ar-photo-booth-grooms-entrance.jpg 1333x2000)
+![Andrew and Rafael hand in hand with their officiant beneath the ivy-covered arch](/media/ar-grooms-ceremony-arch.jpg 1333x2000)
+
+![Two mariachi musicians playing from the stone stairway above the courtyard](/media/ar-mariachi-stairs.jpg 2000x1333)
+
 ## Ending the Night on a Delicious Note
 
 As much as I love designing beautiful weddings, I care just as much about the guest experience.
@@ -745,7 +755,14 @@ After an evening of celebrating, dancing, and enjoying the courtyard, it was suc
 
 It's those little touches that make a wedding feel personal and memorable.
 
-![A candlelit banquet table with terracotta vessels against a Tlaquepaque wall at night](/media/ar-table-zona-wall-4b0e8cff.jpg 709x1036)
+![A candlelit banquet table with terracotta vessels against a Tlaquepaque wall at night](/media/ar-table-zona-wall-hi.jpg 1333x2000)
+![A candlelit table under a Tlaquepaque archway with bougainvillea and terracotta vessels](/media/ar-table-bougainvillea-wall.jpg 1333x2000)
+
+![A carved wooden bar with lion legs, a gold arched shelf and a bouquet of red and peach mums](/media/ar-carved-wood-bar.jpg 1333x2000)
+![The signature cocktail sign in a gold frame, with red and peach mums beside it](/media/ar-bar-menu-sign-mums.jpg 1333x2000)
+
+![Guest seating charts printed on satin and draped over terracotta urns](/media/ar-seating-chart-satin-pots.jpg 1333x2000)
+![One of the grooms laughing in an olive suit with a marigold boutonniere and a bolo tie](/media/ar-groom-laughing-marigold.jpg 1333x2000)
 
 ## A Wedding We'll Always Remember
 
@@ -762,6 +779,8 @@ I love being able to take a couple's initial inspiration and show them possibili
 What started as eucalyptus and touches of orange became a completely custom Spanish-inspired celebration, and I couldn't be happier with how everything came together.
 
 Andrew and Rafael, thank you for trusting us with such a special day. It was truly an honor to bring this one to life. 🤍
+
+![Arabella with Andrew and Rafael beneath the ivy at Tlaquepaque](/media/ar-arabella-with-andrew-rafael.jpg 2000x1333)
 
 **With love,**
 Arabella

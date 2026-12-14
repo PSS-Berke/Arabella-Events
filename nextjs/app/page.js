@@ -6,6 +6,7 @@ import PressBar from '@/components/PressBar';
 import PostCover from '@/components/PostCover';
 import { VENDORS } from '@/lib/vendors-content';
 import { IMG } from '@/lib/content';
+import { HEART_PARAS } from '@/lib/about-content';
 import { POSTS, formatDate } from '@/lib/blog-content';
 import { pageMeta } from '@/lib/seo';
 
@@ -24,7 +25,8 @@ export const metadata = pageMeta({
  * in, and narrow, low-contrast paragraphs). Everything is now live text and
  * full-size photography:
  *   hero → divider → press banner → services → reviews →
- *   recent weddings → closing call to action.
+ *   design photos → reviews → recent weddings → Dana + Arabella →
+ *   meet Arabella → closing call to action.
  */
 
 const H2 = 'm-0 font-display text-[24px] font-normal uppercase tracking-[0.16em] sm:text-[30px] md:text-[36px]';
@@ -53,6 +55,26 @@ const SERVICES = [
     href: '/rentals',
     img: { src: '/media/gold-candelabra-hurricanes-b0a78a95.jpg', alt: 'Gold candelabra with taper candles in glass hurricanes on a reception table', w: 1333, h: 2000 },
   },
+];
+
+const AP = '/blog/spanish-inspired-wedding-tlaquepaque-sedona';
+const CP = '/blog/club-porter-wedding-enchantment-resort-sedona';
+// Design details from two recent weddings, each linking to its story.
+// One wide feature (the Club Porter bar), then close-up details in a grid.
+const DESIGN_FEATURE = {
+  href: CP,
+  src: '/media/cp-bar-wide-gold-shelf.jpg',
+  alt: 'The full Club Porter bar framed by gold wire barstools, with beaded lamps and moss-green velvet drapery',
+  w: 2000,
+  h: 1333,
+};
+const DESIGN = [
+  { href: AP, src: '/media/ar-place-setting-menu.jpg', alt: 'A patterned plate, bronze flatware and a chalkboard-style menu beside a terracotta vessel of mums', w: 1333, h: 2000 },
+  { href: CP, src: '/media/cp-bar-cheers-porters.jpg', alt: 'The Club Porter bar with a gold circular shelf, pink feathers and a green velvet runner', w: 1333, h: 2000 },
+  { href: AP, src: '/media/ar-mums-terracotta-place-card.jpg', alt: 'Orange and red mums spilling from a terracotta vessel beside a terracotta place card', w: 1333, h: 2000 },
+  { href: CP, src: '/media/cp-lounge-lamp-velvet.jpg', alt: 'A lounge corner with a beaded lamp and velvet furniture at Club Porter', w: 1333, h: 2000 },
+  { href: AP, src: '/media/ar-chrysanthemum-centerpiece-hi.jpg', alt: 'Burnt-red chrysanthemums on a taupe runner between glassware', w: 1333, h: 2000 },
+  { href: CP, src: '/media/cp-dessert-blueberry-cups.jpg', alt: 'A dessert display of blueberry cups at Club Porter', w: 1333, h: 2000 },
 ];
 
 export default function Home() {
@@ -93,6 +115,39 @@ export default function Home() {
               <span className={`${LINK} mt-5`}>Learn more</span>
             </Link>
           ))}
+        </div>
+      </section>
+
+      {/* Design photos from recent weddings */}
+      <section className="mx-auto max-w-[1120px] px-6 pb-12 text-center md:px-10 md:pb-16">
+        <div className={SCRIPT}>a peek at our</div>
+        <h2 className={`${H2} mt-2`}>Design</h2>
+        <Link href={DESIGN_FEATURE.href} className="group mt-10 block overflow-hidden">
+          <Image
+            src={DESIGN_FEATURE.src}
+            alt={DESIGN_FEATURE.alt}
+            width={DESIGN_FEATURE.w}
+            height={DESIGN_FEATURE.h}
+            sizes="(min-width: 1120px) 1040px, 92vw"
+            className="h-auto w-full transition-transform duration-700 group-hover:scale-[1.02]"
+          />
+        </Link>
+        <div className="mt-3 grid grid-cols-2 gap-3 md:mt-4 md:grid-cols-3 md:gap-4">
+          {DESIGN.map((d) => (
+            <Link key={d.src} href={d.href} className="group block overflow-hidden">
+              <Image
+                src={d.src}
+                alt={d.alt}
+                width={d.w}
+                height={d.h}
+                sizes="(min-width: 1120px) 345px, (min-width: 768px) 30vw, 46vw"
+                className="aspect-[4/5] h-auto w-full object-cover transition-transform duration-700 group-hover:scale-[1.04]"
+              />
+            </Link>
+          ))}
+        </div>
+        <div className="mt-10">
+          <Link href="/gallery" className={LINK}>See the gallery</Link>
         </div>
       </section>
 
@@ -155,6 +210,29 @@ export default function Home() {
             <p className="m-0 mt-4 font-display text-[18px] uppercase tracking-[0.12em]">Starting at $10,500</p>
             <div className="mt-8">
               <Link href="/services#dana-and-arabella" className={LINK}>See the package</Link>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Meet Arabella (copy from lib/about-content.js, full story on /arabella) */}
+      <section className="border-t border-[#e6ddd2] px-6 py-12 md:py-16">
+        <div className="mx-auto grid max-w-[1040px] items-center gap-10 md:grid-cols-[1.15fr_1fr] md:gap-14">
+          <Image
+            src="/media/ar-arabella-sweetheart-table.jpg"
+            alt="Arabella smiling behind the sweetheart table she designed, with ivory draping, candles and terracotta florals"
+            width={2000}
+            height={1333}
+            sizes="(min-width: 768px) 560px, 92vw"
+            className="h-auto w-full"
+          />
+          <div className="text-center md:text-left">
+            <div className={SCRIPT}>meet</div>
+            <h2 className={`${H2} mt-2`}>Arabella</h2>
+            <p className="m-0 mt-6 font-display text-[19px] italic leading-[1.6] text-[#5a4634] md:text-[21px]">{HEART_PARAS[0]}</p>
+            <p className="m-0 mt-4 text-[15.5px] font-light leading-[1.95] tracking-[0.02em] text-[#4a3a2c]">{HEART_PARAS[5]}</p>
+            <div className="mt-8">
+              <Link href="/arabella" className={LINK}>Read her story</Link>
             </div>
           </div>
         </div>
