@@ -55,6 +55,32 @@ const DESIGN_FROM_GALLERY = new Set([
   '/media/4B27FF08-1DC7-4562-926D-EA128012AAA9--e9962c1f.png', // ceremony chairs
   '/media/D609A444-4075-4652-B221-4411AF985573-1-_JPG-e5561297.jpg', // reception tent
   '/media/49b5c3_d51a156bded7463ebe9cc08643708126-6daba43a.png', // audio guestbook
+  // Dec 2026 additions (design-focused)
+  '/media/ac-calle-reception-overhead-65e72f42.jpg',
+  '/media/ar-banquet-tables-courtyard-hi.jpg',
+  '/media/ar-bar-menu-sign-mums.jpg',
+  '/media/ar-cake-grooms-papel-picado.jpg',
+  '/media/ar-carved-wood-bar.jpg',
+  '/media/ar-checkerboard-dance-floor-hi.jpg',
+  '/media/ar-chrysanthemum-centerpiece-hi.jpg',
+  '/media/ar-long-tables-papel-picado-hi.jpg',
+  '/media/ar-mums-terracotta-place-card.jpg',
+  '/media/ar-place-setting-menu.jpg',
+  '/media/ar-seating-chart-satin-pots.jpg',
+  '/media/ar-sweetheart-table-hi.jpg',
+  '/media/ar-table-bougainvillea-wall.jpg',
+  '/media/ar-table-zona-wall-hi.jpg',
+  '/media/ar-terracotta-place-settings-hi.jpg',
+  '/media/cp-bar-cheers-porters.jpg',
+  '/media/cp-bar-wide-gold-shelf.jpg',
+  '/media/cp-dessert-blueberry-cups.jpg',
+  '/media/cp-film-dessert-velvet.jpg',
+  '/media/cp-lounge-lamp-velvet.jpg',
+  '/media/film-candles-fireplace-b617fac6.jpg',
+  '/media/hh-tables-cake-arched-windows-30751e31.jpg',
+  '/media/ja-vintage-cake-initials-c75c40bf.jpg',
+  '/media/signage-reeders-welcome-1d626d80.jpg',
+  '/media/film-checkerboard-floor-red-rock-night.jpg',
 ]);
 
 const HERO = GALLERY_ITEMS[0]; // wide 4.7:1 film clip, full width above the columns
