@@ -24,14 +24,14 @@
 export const POSTS = [
   {
     slug: 'pressed-flower-wedding-don-hoels-cabins-sedona',
-    title: 'Pressed Petals & Wildflowers: Monique & Ian at Hoel Reserve',
+    title: 'Monique & Ian | A Summer Camp Love Story',
     couple: 'Monique & Ian',
-    date: '2026-12-13',
-    location: 'Hoel Reserve (formerly Don Hoel’s Cabins), Sedona',
+    date: '2026-05-01',
+    location: 'Don Hoel’s Cabins, Sedona, Arizona',
     excerpt:
-      'Hand-pressed flower place cards edged in gold leaf, a wildflower-embroidered gown, tangerine poppies and powder-blue delphinium, and a sweetheart table draped between the trees: Monique and Ian’s wedding in the pines of Oak Creek Canyon.',
+      'Tucked away beneath the towering trees of Oak Creek Canyon, Monique and Ian wanted their wedding to feel like a nostalgic summer camp getaway with all of their favorite people: colorful, whimsical, a little unconventional, and nothing too serious.',
     description:
-      'Monique and Ian’s wedding at Hoel Reserve (formerly Don Hoel’s Cabins) in Sedona: pressed-flower place cards, wildflower florals, a draped sweetheart table and a ceremony beneath an iron gazebo and crystal chandelier.',
+      'Monique and Ian’s summer camp-inspired wedding at Don Hoel’s Cabins in Sedona: handwritten details, playful spring florals, vintage-inspired crystal, handmade pressed-flower name pieces, and an abundance of candlelight.',
     cover: {
       src: '/media/mi-vows-ivy-arch.jpg',
       alt: 'Monique smiling up at Ian as they hold hands during their ceremony beside the rusted iron arch',
@@ -40,69 +40,43 @@ export const POSTS = [
     },
     vendors: [
       { role: 'Planning, Design & Coordination', name: 'Arabella’s Weddings & Events' },
-      { role: 'Venue', name: 'Hoel Reserve (formerly Don Hoel’s Cabins), Sedona' },
+      { role: 'Venue', name: 'Don Hoel’s Cabins, Sedona' },
     ],
     photos: [],
-    body: `*Soft, romantic, a little wild, and completely at home among the towering trees of Oak Creek Canyon.*
+    body: `*May 1, 2026 | Don Hoel’s Cabins, Sedona, Arizona*
 
-Some weddings feel like they were pulled straight from the pages of a pressed-flower book. Monique and Ian’s wedding at Hoel Reserve was exactly that: tangerine poppies, powder-blue delphinium, gold leaf, and candlelight, all set beneath the pines.
+Tucked away beneath the towering trees of Oak Creek Canyon, Monique and Ian wanted their wedding to feel like a nostalgic summer camp getaway with all of their favorite people. Colorful, whimsical, a little unconventional, and nothing too serious.
 
 ![Monique smiling up at Ian as they hold hands during their ceremony beside the rusted iron arch](/media/mi-vows-ivy-arch.jpg 1333x2000)
 
-## The Setting
+Their vision embraced the beauty of imperfection: handwritten details, playful spring florals, vintage-inspired crystal, soft fabrics, and an abundance of candlelight. Rather than creating an overly polished atmosphere, we leaned into the natural charm of Don Hoel’s Cabins, allowing the surrounding forest to become part of the design.
 
-Hoel Reserve already has so much character on its own. Tall trees, creekside shade, string lights draped overhead, and a rusted iron gazebo with a crystal chandelier hanging right in the middle of it all.
+![The ceremony lawn at Don Hoel’s Cabins with round white-linen tables beneath tall trees, guests seated before an iron gazebo and chandelier](/media/mi-ceremony-lawn-round-tables-gazebo.jpg 1333x2000)
 
-We let the venue do what it does best. Round tables dressed in simple white linens were scattered across the lawn beneath the canopy, with the ceremony seating set up in front of the gazebo, so the whole celebration felt like one big gathering in the woods.
+![Monique walking down the aisle in her embroidered floral gown, holding a bouquet of orange poppies, roses and blue delphinium](/media/mi-father-walks-monique-bouquet.jpg 1341x2000)
+![Monique walking down a white aisle runner past smiling guests](/media/mi-aisle-walk-white-runner.jpg 1333x2000)
 
-![The ceremony lawn at Hoel Reserve with round white-linen tables scattered beneath tall trees, guests seated before the iron gazebo and chandelier](/media/mi-ceremony-lawn-round-tables-gazebo.jpg 1333x2000)
+Even Monique’s beautifully embroidered floral wedding gown complemented the whimsical garden-inspired details throughout the celebration.
 
-## The Walk
+![Monique laughing, her embroidered floral gown and veil flowing](/media/mi-father-daughter-laughing.jpg 1435x2000)
+![Monique laughing arm in arm in front of the iron gazebo and chandelier](/media/mi-father-daughter-gazebo.jpg 1333x2000)
 
-Monique’s dad walked her down the aisle on a simple white runner, and I’m not sure there was a dry eye in the forest.
+One of my favorite personal touches was handcrafting their table numbers and personalized name pieces using real pressed flowers and delicate gold edging. I made these as a wedding gift to Monique and Ian, creating something sentimental that they could cherish long after their wedding day.
 
-Her gown was covered in embroidered wildflowers and soft three-dimensional blooms, with a long veil to match. Her bouquet was the best kind of wild: orange poppies, peach roses, blue delphinium, and little white blooms tucked between greenery.
-
-![Monique’s father walking her down the aisle, her bouquet of orange poppies, roses and blue delphinium in her hands](/media/mi-father-walks-monique-bouquet.jpg 1341x2000)
-![Monique and her father walking down a white aisle runner past smiling guests](/media/mi-aisle-walk-white-runner.jpg 1333x2000)
-
-## A Moment With Dad
-
-One of my favorite moments of the day was this one. Monique laughing with her dad beside the gazebo, both of them completely in it.
-
-![Monique laughing with her dad, her wildflower gown and veil flowing](/media/mi-father-daughter-laughing.jpg 1435x2000)
-![Monique and her dad laughing together in front of the iron gazebo and chandelier](/media/mi-father-daughter-gazebo.jpg 1333x2000)
-
-## The Details
-
-The place cards are what I can’t stop thinking about. Each name was written by hand on a pressed-flower oval edged in gold leaf, set on a scalloped white plate over a hammered gold charger, with a champagne satin napkin tied in a soft bow.
-
-![Scalloped white plates on hammered gold chargers with pressed-flower place cards for Monique and Ian, beside a bouquet and two orange cocktails](/media/mi-pressed-flower-plates-monique-ian.jpg 2000x1333)
-![Two pressed-flower place cards reading Monique and Ian beside cut-crystal bud vases and orange cocktails with lime](/media/mi-pressed-flower-place-cards-cocktails.jpg 1333x2000)
-![Monique’s pressed-flower place card on a scalloped plate beside a bouquet and a charcuterie board](/media/mi-monique-place-setting-bouquet.jpg 1333x2000)
-
-## The Sweetheart Table
-
-For Monique and Ian’s own table, we hung soft ivory draping between the trees and set a weathered farm table beneath it, finished with a chiffon runner that spilled over the edge.
-
-The florals were set in a rustic wooden box in peach, coral, blush, and powder blue, surrounded by taper candles, tulip votives, and little bud vases of ranunculus and poppies, so the whole table glowed as the light faded.
+![Scalloped white plates on hammered gold chargers with pressed-flower name pieces for Monique and Ian](/media/mi-pressed-flower-plates-monique-ian.jpg 2000x1333)
+![Two pressed-flower name pieces reading Monique and Ian beside bud vases and orange cocktails with lime](/media/mi-pressed-flower-place-cards-cocktails.jpg 1333x2000)
+![Monique’s pressed-flower name piece on a scalloped plate beside a bouquet and a charcuterie board](/media/mi-monique-place-setting-bouquet.jpg 1333x2000)
 
 ![The sweetheart table beneath ivory draping hung between trees, a wooden box of wildflowers and candles along a chiffon runner](/media/mi-sweetheart-table-draped-trees.jpg 2000x1333)
-![Close-up of the sweetheart table florals, tulip votives, pillar candles and bud vases on a chiffon runner](/media/mi-sweetheart-florals-candles.jpg 2000x1202)
+![Close-up of sweetheart table florals, tulip votives, pillar candles and bud vases on a chiffon runner](/media/mi-sweetheart-florals-candles.jpg 2000x1202)
 
-## Dinner
+![An overhead view of a charcuterie board and plated dinner beside tumbling florals and pressed-flower name pieces](/media/mi-charcuterie-brisket-table.jpg 2000x1333)
 
-Dinner was a feast. A charcuterie board with cheeses, cured meats, and pickles sat beside a hearty plated spread, with florals tumbling right across the table.
-
-![An overhead view of a charcuterie board and a hearty plated dinner beside tumbling florals and pressed-flower place cards](/media/mi-charcuterie-brisket-table.jpg 2000x1333)
-
-## After Dark
-
-As the sun went down, the string lights came on, and Monique and Ian held each other close with their guests gathered at the tables behind them.
+As the sun disappeared behind the canyon, the glow of string lights and candles transformed the forest into something reminiscent of a childhood summer evening: nostalgic, carefree, and full of warmth.
 
 ![Monique and Ian wrapped in an embrace beneath glowing string lights, guests seated at tables in the background](/media/mi-first-dance-glow-string-lights.jpg 1333x2000)
 
-Congratulations, Monique and Ian. It was a joy to be part of your day.
+Monique and Ian’s wedding was a beautiful reminder that weddings don't always have to be grand or serious to be remarkable. Sometimes, the magic is in the handwritten details, the handmade keepsakes, and the simplicity of celebrating love beneath the trees.
 
 *Arabella's Weddings & Events | Full-Service Wedding Planning & Design in Scottsdale, Arizona*`,
   },
