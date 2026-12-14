@@ -68,13 +68,14 @@ const DESIGN_FEATURE = {
   w: 2000,
   h: 1333,
 };
+const BM = '/blog/garden-estate-wedding-lauberge-de-sedona';
 const DESIGN = [
-  { href: AP, src: '/media/ar-place-setting-menu.jpg', alt: 'A patterned plate, bronze flatware and a chalkboard-style menu beside a terracotta vessel of mums', w: 1333, h: 2000 },
-  { href: CP, src: '/media/cp-bar-cheers-porters.jpg', alt: 'The Club Porter bar with a gold circular shelf, pink feathers and a green velvet runner', w: 1333, h: 2000 },
-  { href: AP, src: '/media/ar-mums-terracotta-place-card.jpg', alt: 'Orange and red mums spilling from a terracotta vessel beside a terracotta place card', w: 1333, h: 2000 },
-  { href: CP, src: '/media/cp-lounge-lamp-velvet.jpg', alt: 'A lounge corner with a beaded lamp and velvet furniture at Club Porter', w: 1333, h: 2000 },
-  { href: AP, src: '/media/ar-chrysanthemum-centerpiece-hi.jpg', alt: 'Burnt-red chrysanthemums on a taupe runner between glassware', w: 1333, h: 2000 },
-  { href: CP, src: '/media/cp-dessert-blueberry-cups.jpg', alt: 'A dessert display of blueberry cups at Club Porter', w: 1333, h: 2000 },
+  { href: '/gallery', src: '/media/crystal-chandelier-amaranth-1b294729.jpg', alt: 'A crystal chandelier draped with red amaranth beneath string lights at night', w: 1333, h: 2000 },
+  { href: '/gallery', src: '/media/red-anthurium-floral-table-d523165a.jpg', alt: 'Tall red anthurium, orchid and amaranth arrangement beside a crushed-velvet sweetheart table', w: 1333, h: 2000 },
+  { href: BM, src: '/media/chandeliers-string-lights-calla-tables.jpg', alt: 'Crystal chandeliers and string lights above long wooden tables with white calla lilies', w: 1290, h: 1843 },
+  { href: AP, src: '/media/ar-banquet-tables-courtyard-hi.jpg', alt: 'Banquet tables with taupe runners and terracotta pottery beneath papel picado in the Tlaquepaque courtyard', w: 1333, h: 2000 },
+  { href: BM, src: '/media/sweetheart-table-how-sweet-it-is-chandelier.jpg', alt: 'A sweetheart table in sage linen under a crystal chandelier, with a banner reading How sweet it is to be loved by you', w: 1290, h: 1849 },
+  { href: CP, src: '/media/cp-film-dessert-velvet.jpg', alt: 'A dessert display on green velvet drapery at Club Porter', w: 1347, h: 2000 },
 ];
 
 export default function Home() {
