@@ -29,6 +29,21 @@ export const metadata = pageMeta({
  *   meet Arabella → closing call to action.
  */
 
+const REVEAL = [
+  ['/blog/old-world-italian-inspired-wedding-tlaquepaque-sedona', 'sg-reveal-entrance-mermaid-gown', 1066, 1600, 'The bride in her lace mermaid gown and cross necklace and the groom in a shimmering plum jacket walking hand in hand into their reception'],
+  ['/blog/old-world-italian-inspired-wedding-tlaquepaque-sedona', 'sg-reveal-entrance-courtyard-walk', 1600, 1066, 'The newlyweds holding hands and smiling as they walk into the reception past a tiled planter and stucco wall'],
+  ['/blog/old-world-italian-inspired-wedding-tlaquepaque-sedona', 'sg-reveal-entrance-black-and-white', 1066, 1600, 'Black and white photo of the bride and groom entering their reception hand in hand, she mid-gasp with delight'],
+  ['/blog/old-world-italian-inspired-wedding-tlaquepaque-sedona', 'sg-reveal-entrance-tilted-lantern', 1066, 1600, 'The bride and groom entering the reception beneath a glowing lantern, a red rose in the foreground'],
+  ['/blog/spanish-inspired-wedding-tlaquepaque-sedona', 'ar-reveal-papel-picado-embrace', 1066, 1600, 'Two grooms in an olive suit and a marigold double-breasted jacket embracing beneath strings of papel picado in the Tlaquepaque courtyard'],
+  ['/blog/spanish-inspired-wedding-tlaquepaque-sedona', 'ar-reveal-sweetheart-table-drapes', 1600, 1066, 'Two grooms stepping up to their draped sweetheart table, dahlias, roses and pillar candles at its base, a lantern chandelier overhead'],
+  ['/blog/spanish-inspired-wedding-tlaquepaque-sedona', 'ar-reveal-groom-marigold-bolo', 1066, 1600, 'A groom in an olive suit with a bolo tie and marigold boutonniere laughing as he arrives at the reception'],
+  ['/blog/garden-estate-wedding-lauberge-de-sedona', 'brides-walking-hand-in-hand-string-lights', 1290, 1720, 'Two brides in white gowns walking hand in hand beneath string lights, one holding a cocktail'],
+  ['/blog/old-world-italian-inspired-wedding-tlaquepaque-sedona', 'sg-reveal-first-embrace-chandelier', 1067, 1600, 'The couple embracing beside the draped sweetheart table, a crystal chandelier with red amaranth glowing above'],
+  ['/blog/old-world-italian-inspired-wedding-tlaquepaque-sedona', 'sg-reveal-bride-laughing-embrace', 1067, 1600, 'The bride laughing over the groom\'s shoulder as they hug, his shimmering plum jacket catching the light'],
+  ['/blog/old-world-italian-inspired-wedding-tlaquepaque-sedona', 'sg-reveal-groom-bride-embrace-guest', 1600, 1066, 'The groom smiling at the camera in his shimmering plum jacket while the bride hugs a guest beside the red florals'],
+  ['/blog/old-world-italian-inspired-wedding-tlaquepaque-sedona', 'sg-reveal-groom-pointing-smile', 1600, 1067, 'The groom in a black shirt and plum jacquard jacket pointing to his smile'],
+].map(([href, name, w, h, alt]) => ({ href, src: `/media/${name}.jpg`, w, h, alt }));
+
 const H2 = 'm-0 font-display text-[24px] font-normal uppercase tracking-[0.16em] sm:text-[30px] md:text-[36px]';
 const SCRIPT = 'font-script text-[40px] leading-none md:text-[56px]';
 const LINK =
@@ -167,6 +182,30 @@ export default function Home() {
         </div>
         <div className="mt-10">
           <Link href="/gallery" className={LINK}>See the gallery</Link>
+        </div>
+      </section>
+
+      {/* Reception reveal: couples' grand entrances (Dec 2026) */}
+      <section className="mx-auto max-w-[1120px] px-6 pb-12 text-center md:px-10 md:pb-16">
+        <div className={SCRIPT}>the grand</div>
+        <h2 className={`${H2} mt-2`}>Reception Reveal</h2>
+        <div className="mt-10 columns-2 gap-3 md:columns-4 md:gap-4">
+          {REVEAL.map((r) => (
+            <Link
+              key={r.src}
+              href={r.href}
+              className="group mb-3 block break-inside-avoid overflow-hidden md:mb-4"
+            >
+              <Image
+                src={r.src}
+                alt={r.alt}
+                width={r.w}
+                height={r.h}
+                sizes="(min-width: 1120px) 255px, (min-width: 768px) 23vw, 46vw"
+                className="h-auto w-full transition-transform duration-700 group-hover:scale-[1.04]"
+              />
+            </Link>
+          ))}
         </div>
       </section>
 
