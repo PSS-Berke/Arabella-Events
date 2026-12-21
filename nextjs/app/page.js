@@ -31,7 +31,7 @@ export const metadata = pageMeta({
 
 const REVEAL = [
   ['/blog/club-porter-wedding-enchantment-resort-sedona', 'reveal-couple-doorway-cream-sofa', 1016, 1600, 'Ashlynn and Bryce entering their reception through a doorway, he in a black tuxedo holding a cocktail and she in a strapless gown with sheer gloves, a cream curved sofa in the foreground'],
-  ['/blog/old-world-italian-inspired-wedding-tlaquepaque-sedona', 'sg-reveal-entrance-mermaid-gown', 1066, 1600, 'Sarah and Grant walking hand in hand into their reception, she in a lace mermaid gown and cross necklace and he in a shimmering plum jacket'],
+  ['/blog/old-world-italian-inspired-wedding-tlaquepaque-sedona', 'sg-reveal-entrance-black-and-white', 1066, 1600, 'Black and white photo of Sarah and Grant entering their reception hand in hand, Sarah with her jaw dropped in delighted surprise'],
   ['/blog/spanish-inspired-wedding-tlaquepaque-sedona', 'ar-reveal-papel-picado-embrace', 1066, 1600, 'Andrew and Rafael embracing in their reception entrance beneath strings of papel picado in the Tlaquepaque courtyard'],
   ['/blog/garden-estate-wedding-lauberge-de-sedona', 'brides-walking-hand-in-hand-string-lights', 1290, 1720, 'Brynn and Megan in white gowns walking hand in hand into their reception beneath string lights, one holding a cocktail'],
 ].map(([href, name, w, h, alt]) => ({ href, src: `/media/${name}.jpg`, w, h, alt }));
@@ -194,17 +194,6 @@ export default function Home() {
               />
             </Link>
           ))}
-        </div>
-        <div className="mt-3 flex justify-center md:mt-4">
-          <video
-            src="/media/reveal-video-vertical.mp4"
-            poster="/media/reveal-video-vertical-poster.jpg"
-            controls
-            playsInline
-            preload="none"
-            aria-label="Two brides in white gowns walking hand in hand into their reception beneath string lights"
-            className="block aspect-[9/16] w-full max-w-[340px] bg-black object-cover"
-          />
         </div>
       </section>
 
