@@ -31,8 +31,8 @@ export const metadata = pageMeta({
 
 const REVEAL = [
   ['/blog/club-porter-wedding-enchantment-resort-sedona', 'reveal-couple-doorway-cream-sofa', 1016, 1600, 'Ashlynn and Bryce entering their reception through a doorway, he in a black tuxedo holding a cocktail and she in a strapless gown with sheer gloves, a cream curved sofa in the foreground'],
-  ['/blog/old-world-italian-inspired-wedding-tlaquepaque-sedona', 'sg-reveal-entrance-black-and-white', 1066, 1600, 'Black and white photo of Sarah and Grant entering their reception hand in hand, Sarah with her jaw dropped in delighted surprise'],
-  ['/blog/spanish-inspired-wedding-tlaquepaque-sedona', 'ar-reveal-papel-picado-embrace', 1066, 1600, 'Andrew and Rafael embracing in their reception entrance beneath strings of papel picado in the Tlaquepaque courtyard'],
+  ['/blog/old-world-italian-inspired-wedding-tlaquepaque-sedona', 'sg-reveal-entrance-courtyard-walk', 1600, 1066, 'Sarah and Grant holding hands as they enter their reception, Sarah with her jaw dropped in delighted surprise, he in a shimmering plum jacket'],
+  ['/blog/spanish-inspired-wedding-tlaquepaque-sedona', 'ar-reveal-groom-bw-dance-floor', 1066, 1600, 'Black and white photo of Rafael in a double-breasted linen suit and bolo tie holding a cocktail on the dance floor, Andrew walking behind him beneath papel picado'],
   ['/blog/garden-estate-wedding-lauberge-de-sedona', 'brides-walking-hand-in-hand-string-lights', 1290, 1720, 'Brynn and Megan in white gowns walking hand in hand into their reception beneath string lights, one holding a cocktail'],
 ].map(([href, name, w, h, alt]) => ({ href, src: `/media/${name}.jpg`, w, h, alt }));
 
