@@ -44,6 +44,7 @@ const REVEAL = [
   ['/blog/old-world-italian-inspired-wedding-tlaquepaque-sedona', 'sg-reveal-groom-pointing-smile', 1600, 1067, 'The groom in a black shirt and plum jacquard jacket pointing to his smile'],
   ['/gallery', 'reveal-couple-doorway-cream-sofa', 1017, 1600, 'The bride and groom, he in a black tuxedo holding a cocktail and she in a strapless gown with sheer gloves, smiling in a doorway as they enter the reception, a cream curved sofa in the foreground'],
   ['/gallery', 'reveal-couple-bw-courtyard-walk', 1600, 1067, 'Black and white photo of the couple walking hand in hand into the reception beneath a tree and string lights, his bow tie and her sheer cape sleeves and long veil in motion'],
+  ['/blog/spanish-inspired-wedding-tlaquepaque-sedona', 'ar-reveal-groom-bw-dance-floor', 1066, 1600, 'Black and white photo of a groom in a double-breasted linen suit and bolo tie holding a cocktail on the dance floor, his husband walking behind him beneath papel picado'],
 ].map(([href, name, w, h, alt]) => ({ href, src: `/media/${name}.jpg`, w, h, alt }));
 
 const H2 = 'm-0 font-display text-[24px] font-normal uppercase tracking-[0.16em] sm:text-[30px] md:text-[36px]';
@@ -208,6 +209,26 @@ export default function Home() {
               />
             </Link>
           ))}
+        </div>
+        <div className="mt-3 grid gap-3 md:mt-4 md:grid-cols-[81fr_256fr] md:items-start md:gap-4">
+          <video
+            src="/media/reveal-video-vertical.mp4"
+            poster="/media/reveal-video-vertical-poster.jpg"
+            controls
+            playsInline
+            preload="none"
+            aria-label="Two brides in white gowns walking hand in hand into their reception beneath string lights"
+            className="mx-auto block aspect-[9/16] w-full max-w-[340px] bg-black object-cover md:max-w-none"
+          />
+          <video
+            src="/media/reveal-video-landscape.mp4"
+            poster="/media/reveal-video-landscape-poster.jpg"
+            controls
+            playsInline
+            preload="none"
+            aria-label="A groom in a cream suit and a bride in a sheer cape holding hands and smiling as they are announced into their reception at Tlaquepaque"
+            className="block aspect-video w-full bg-black object-cover"
+          />
         </div>
       </section>
 
