@@ -30,12 +30,10 @@ export const metadata = pageMeta({
  */
 
 const REVEAL = [
-  ['/blog/old-world-italian-inspired-wedding-tlaquepaque-sedona', 'sg-reveal-entrance-mermaid-gown', 1066, 1600, 'The bride in her lace mermaid gown and cross necklace and the groom in a shimmering plum jacket walking hand in hand into their reception'],
-  ['/blog/spanish-inspired-wedding-tlaquepaque-sedona', 'ar-reveal-sweetheart-table-drapes', 1600, 1066, 'Two grooms stepping up to their draped sweetheart table, dahlias, roses and pillar candles at its base, a lantern chandelier overhead'],
-  ['/blog/old-world-italian-inspired-wedding-tlaquepaque-sedona', 'sg-reveal-first-embrace-chandelier', 1067, 1600, 'The couple embracing beside the draped sweetheart table, a crystal chandelier with red amaranth glowing above'],
-  ['/blog/old-world-italian-inspired-wedding-tlaquepaque-sedona', 'sg-reveal-entrance-courtyard-walk', 1600, 1066, 'The newlyweds holding hands and smiling as they walk into the reception past a tiled planter and stucco wall'],
-  ['/blog/spanish-inspired-wedding-tlaquepaque-sedona', 'ar-reveal-papel-picado-embrace', 1066, 1600, 'Two grooms in an olive suit and a marigold double-breasted jacket embracing beneath strings of papel picado in the Tlaquepaque courtyard'],
-  ['/gallery', 'reveal-couple-bw-courtyard-walk', 1600, 1067, 'Black and white photo of the couple walking hand in hand into the reception beneath a tree and string lights, his bow tie and her sheer cape sleeves and long veil in motion'],
+  ['/blog/club-porter-wedding-enchantment-resort-sedona', 'reveal-couple-doorway-cream-sofa', 1016, 1600, 'Ashlynn and Bryce entering their reception through a doorway, he in a black tuxedo holding a cocktail and she in a strapless gown with sheer gloves, a cream curved sofa in the foreground'],
+  ['/blog/old-world-italian-inspired-wedding-tlaquepaque-sedona', 'sg-reveal-entrance-mermaid-gown', 1066, 1600, 'Sarah and Grant walking hand in hand into their reception, she in a lace mermaid gown and cross necklace and he in a shimmering plum jacket'],
+  ['/blog/spanish-inspired-wedding-tlaquepaque-sedona', 'ar-reveal-papel-picado-embrace', 1066, 1600, 'Andrew and Rafael embracing in their reception entrance beneath strings of papel picado in the Tlaquepaque courtyard'],
+  ['/blog/garden-estate-wedding-lauberge-de-sedona', 'brides-walking-hand-in-hand-string-lights', 1290, 1720, 'Brynn and Megan in white gowns walking hand in hand into their reception beneath string lights, one holding a cocktail'],
 ].map(([href, name, w, h, alt]) => ({ href, src: `/media/${name}.jpg`, w, h, alt }));
 
 const H2 = 'm-0 font-display text-[24px] font-normal uppercase tracking-[0.16em] sm:text-[30px] md:text-[36px]';
@@ -179,7 +177,7 @@ export default function Home() {
       <section className="mx-auto max-w-[1120px] px-6 pb-12 text-center md:px-10 md:pb-16">
         <div className={SCRIPT}>the grand</div>
         <h2 className={`${H2} mt-2`}>Reception Reveal</h2>
-        <div className="mt-10 columns-2 gap-3 md:columns-3 md:gap-4">
+        <div className="mt-10 columns-2 gap-3 md:columns-4 md:gap-4">
           {REVEAL.map((r) => (
             <Link
               key={r.src}
@@ -191,7 +189,7 @@ export default function Home() {
                 alt={r.alt}
                 width={r.w}
                 height={r.h}
-                sizes="(min-width: 1120px) 340px, (min-width: 768px) 30vw, 46vw"
+                sizes="(min-width: 1120px) 255px, (min-width: 768px) 23vw, 46vw"
                 className="h-auto w-full transition-transform duration-700 group-hover:scale-[1.04]"
               />
             </Link>
