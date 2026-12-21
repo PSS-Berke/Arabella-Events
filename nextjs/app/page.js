@@ -177,12 +177,12 @@ export default function Home() {
       <section className="mx-auto max-w-[1120px] px-6 pb-12 text-center md:px-10 md:pb-16">
         <div className={SCRIPT}>the grand</div>
         <h2 className={`${H2} mt-2`}>Reception Reveal</h2>
-        <div className="mt-10 columns-2 gap-3 md:columns-4 md:gap-4">
+        <div className="mt-10 grid grid-cols-2 gap-3 md:grid-cols-4 md:gap-4">
           {REVEAL.map((r) => (
             <Link
               key={r.src}
               href={r.href}
-              className="group mb-3 block break-inside-avoid overflow-hidden md:mb-4"
+              className="group block overflow-hidden"
             >
               <Image
                 src={r.src}
@@ -190,7 +190,7 @@ export default function Home() {
                 width={r.w}
                 height={r.h}
                 sizes="(min-width: 1120px) 255px, (min-width: 768px) 23vw, 46vw"
-                className="h-auto w-full transition-transform duration-700 group-hover:scale-[1.04]"
+                className="aspect-[4/5] h-auto w-full object-cover transition-transform duration-700 group-hover:scale-[1.04]"
               />
             </Link>
           ))}
