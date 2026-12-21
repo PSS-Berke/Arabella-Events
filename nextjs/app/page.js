@@ -210,7 +210,7 @@ export default function Home() {
             </Link>
           ))}
         </div>
-        <div className="mt-3 grid gap-3 md:mt-4 md:grid-cols-[81fr_256fr] md:items-start md:gap-4">
+        <div className="mt-3 flex justify-center md:mt-4">
           <video
             src="/media/reveal-video-vertical.mp4"
             poster="/media/reveal-video-vertical-poster.jpg"
@@ -218,16 +218,7 @@ export default function Home() {
             playsInline
             preload="none"
             aria-label="Two brides in white gowns walking hand in hand into their reception beneath string lights"
-            className="mx-auto block aspect-[9/16] w-full max-w-[340px] bg-black object-cover md:max-w-none"
-          />
-          <video
-            src="/media/reveal-video-landscape.mp4"
-            poster="/media/reveal-video-landscape-poster.jpg"
-            controls
-            playsInline
-            preload="none"
-            aria-label="A groom in a cream suit and a bride in a sheer cape holding hands and smiling as they are announced into their reception at Tlaquepaque"
-            className="block aspect-video w-full bg-black object-cover"
+            className="block aspect-[9/16] w-full max-w-[340px] bg-black object-cover"
           />
         </div>
       </section>
