@@ -15,7 +15,7 @@ export const metadata = pageMeta({
   title: 'AWE | Weddings Designed to Leave You in Awe · Sedona & Scottsdale',
   brandSuffix: null,
   description:
-    'AWE is a Sedona and Scottsdale wedding planner, with luxury planning, design, and coordination for Sedona, Scottsdale, and Las Vegas celebrations. 300+ events planned.',
+    'AWE designs weddings in Sedona, Scottsdale, and Las Vegas, with luxury planning, bespoke design, and calm, personal coordination from the first hello to the last candle.',
   path: '/',
 });
 
@@ -237,8 +237,11 @@ export default function Home() {
           <div className="text-center md:text-left">
             <div className={SCRIPT}>weddings</div>
             <h2 className={`${H2} mt-2`}>Designed to leave you in awe</h2>
+            <p className="m-0 mt-6 font-display text-[19px] italic leading-[1.6] text-[#5a4634] md:text-[21px]">
+              Planning, design, and coordination for weddings in Sedona, Scottsdale, and Las Vegas.
+            </p>
             <div className="mt-8">
-              <Link href="/contact" className={LINK}>Inquire now</Link>
+              <Link href="/contact" className={LINK}>Begin your inquiry</Link>
             </div>
           </div>
         </div>
@@ -348,7 +351,7 @@ export default function Home() {
             href="/contact"
             className="mt-9 inline-block border border-white bg-white px-8 py-3 text-[12px] font-light uppercase tracking-[0.2em] text-[#443221] no-underline transition-colors hover:bg-transparent hover:text-white"
           >
-            Inquire now
+            Begin your inquiry
           </Link>
         </div>
       </section>
