@@ -42,6 +42,8 @@ const REVEAL = [
   ['/blog/old-world-italian-inspired-wedding-tlaquepaque-sedona', 'sg-reveal-bride-laughing-embrace', 1067, 1600, 'The bride laughing over the groom\'s shoulder as they hug, his shimmering plum jacket catching the light'],
   ['/blog/old-world-italian-inspired-wedding-tlaquepaque-sedona', 'sg-reveal-groom-bride-embrace-guest', 1600, 1066, 'The groom smiling at the camera in his shimmering plum jacket while the bride hugs a guest beside the red florals'],
   ['/blog/old-world-italian-inspired-wedding-tlaquepaque-sedona', 'sg-reveal-groom-pointing-smile', 1600, 1067, 'The groom in a black shirt and plum jacquard jacket pointing to his smile'],
+  ['/gallery', 'reveal-couple-doorway-cream-sofa', 1017, 1600, 'The bride and groom, he in a black tuxedo holding a cocktail and she in a strapless gown with sheer gloves, smiling in a doorway as they enter the reception, a cream curved sofa in the foreground'],
+  ['/gallery', 'reveal-couple-bw-courtyard-walk', 1600, 1067, 'Black and white photo of the couple walking hand in hand into the reception beneath a tree and string lights, his bow tie and her sheer cape sleeves and long veil in motion'],
 ].map(([href, name, w, h, alt]) => ({ href, src: `/media/${name}.jpg`, w, h, alt }));
 
 const H2 = 'm-0 font-display text-[24px] font-normal uppercase tracking-[0.16em] sm:text-[30px] md:text-[36px]';
