@@ -47,7 +47,7 @@ const EXPERIENCES = [
 const PROCESS = [
   {
     title: 'Personal from the First Hello',
-    about: 'Our team of planners knows your wedding inside and out, so nothing is left to chance.',
+    about: 'We know your wedding inside and out, so nothing is left to chance.',
   },
   {
     title: 'Design That Is Only Yours',
